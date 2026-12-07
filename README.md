@@ -129,6 +129,6 @@ Feedback kannst du über die [Testgruppe](https://groups.google.com/g/tuneLINQ-t
 
 Entwickelt von Daniel Spatkowski.
 
-[Website](https://sperling9011-dev.github.io/tuneLINQ/) · [APK-Download](https://sperling9011-dev.github.io/tuneLINQ/Downloads/tuneLINQ.apk) · [Sync-Helper](https://sperling9011-dev.github.io/tuneLINQ-sync-helper/) · [Datenschutz](https://sperling9011-dev.github.io/tuneLINQ/datenschutz.html)
+[Website](https://sperling9011-dev.github.io/tuneLINQ/) · [Sync-Helper](https://sperling9011-dev.github.io/tuneLINQ-sync-helper/) · [Datenschutz](https://sperling9011-dev.github.io/tuneLINQ/datenschutz.html)
 
 </div>
