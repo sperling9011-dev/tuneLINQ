@@ -31,13 +31,14 @@ Der Fokus liegt auf einer intuitiven Bedienung, flüssiger Darstellung und einem
 | Funktion | Beschreibung |
 | :--- | :--- |
 | 🎵 **Musikwiedergabe** | Lokale Musikdateien abspielen, durchsuchen und sortieren. |
-| 📊 **Live FFT-Visualizer** | Eine dynamische Frequenzanzeige, die unmittelbar auf die wiedergegebene Musik reagiert. |
+| 📊 **Mini-Visualizer** | Im Vollbildplayer ein kleiner Visualizer mit den Modi FFT (gespiegelt oder links), Mag/Wave und Orbs |
+| ✨ **Echte visuelle Effekte** | Eine eigene Engine, die Forms, Subforms, TrailDistortions, ColorPalettes und AlphaBlendings darstellt wie die Windows-App tuneLINQ für Windows |
 | 🔀 **Warteschlange** | Weitere Titel einreihen und die Abspielreihenfolge während der Wiedergabe verändern. |
 | 📋 **Wiedergabelisten** | Eigene Playlists erstellen und verwalten. |
-| 📁 **Ordneransicht** | Musik direkt über die vorhandene Ordnerstruktur der Mediathek finden. |
-| 📻 **Internetradio** | Deutsche Radiosender entdecken, Favoriten verwalten und eigene Stream-Adressen hinzufügen. |
+| 📁 **Ordneransicht** | Musik direkt über die vorhandene Ordnerstruktur der Mediathek finden und deren Reihenfolge ändern, als sei es eine Playlist. |
+| 📻 **Internetradio** | Über 50.000 Radiosender entdecken, Favoriten verwalten und eigene Stream-Adressen hinzufügen. |
 | 🎬 **Videoplayer** | Videos abspielen, per Zwei-Finger-Geste zoomen und durch Wischen zur gewünschten Position springen. |
-| 🎚️ **Wiedergabeeinstellungen** | Wiedergabegeschwindigkeit und Überblendung zwischen Titeln anpassen. |
+| 🎚️ **Wiedergabeeinstellungen** | Wiedergabegeschwindigkeit, Tonqualität über den eigenen Equalizer und Überblendung zwischen Titeln anpassen. |
 | 🔄 **PC-Synchronisation** | Musikordner und Playlists über das lokale Netzwerk vom Windows-PC auf Android übertragen. |
 | 🚗 **Android Auto** | Musik im Fahrzeug bedienen und das Wiedergabeverhalten beim Start von Android Auto festlegen. |
 | 🔒 **Datenschutz** | Keine Werbe- oder Analyse-SDKs, keine versteckten Nutzerprofile und kein erforderliches Benutzerkonto für die lokale Nutzung. |
