@@ -53,7 +53,7 @@ Der Fokus liegt auf einer intuitiven Bedienung, flüssiger Darstellung und einem
   <a href="assets/5.png"><img src="assets/5.png" alt="Favoriten und Mediathek mit Übersichten" width="30%"></a>
   <a href="assets/6.png"><img src="assets/6.png" alt="Radiosender aus aller Welt" width="30%"></a>
   <br>
-  <a href="assets/7.png"><img src="assets/7.png" alt="Personalisierbar bis ins letzte Detail" width="62%"></a>
+  <a href="assets/7.png"><img src="assets/7.png" alt="Personalisierbar bis ins letzte Detail" width="30%"></a>
   <a href="assets/8.png"><img src="assets/8.png" alt="Dank tuneLINQ für Windows immer synchron" width="30%"></a>
 </div>
 
