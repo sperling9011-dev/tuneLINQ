@@ -6,7 +6,7 @@ Die nachfolgenden Fehler sind rein optischer Natur, werden aber im nächsten Upd
 - In der Tablet-Ansicht hat die Miniplayer-Leiste keine runden Enden, sondern angerundete Ecken.
 
 
-## 🚧 Das ist noch für die nächsten Updates geplant
+## 🚀🚧 Das ist noch für die nächsten Updates geplant
 
 - "Mediathek" erhält zwei neue Unterkarten: "Alben" und "Künstler:innen"
 
