@@ -117,7 +117,9 @@ Feedback kannst du über die [Testgruppe](https://groups.google.com/g/tunelinq-t
 
 
 ---
-Welche weiteren Funktionen für die App geplant sind, oder welche Probleme es aktuell noch gibt, erfährst du hier.
+
+🚀🐞Welche weiteren Funktionen für die App noch geplant sind, oder welche Probleme es aktuell noch gibt, erfährst du [hier](https://github.com/sperling9011-dev/tunelinq/blob/main/FUTURE-FEATURES-AND-ISSUES.md).
+
 ---
 
 
