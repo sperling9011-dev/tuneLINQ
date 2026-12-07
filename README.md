@@ -7,15 +7,15 @@
 
 Ein moderner Musik- und Videoplayer für Android – kostenlos, vielseitig und ohne störende Werbung.
 
-[![Android](https://img.shields.io/badge/Plattform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://sperling9011-dev.github.io/tunelinq/)
+[![Android](https://img.shields.io/badge/Plattform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://sperling9011-dev.github.io/tuneLINQ/)
 ![Kostenlos](https://img.shields.io/badge/Preis-Kostenlos-76B545?style=flat-square)
 ![Werbefrei](https://img.shields.io/badge/Werbung-Keine-76B545?style=flat-square)
 ![Android Auto](https://img.shields.io/badge/Android-Auto-4285F4?style=flat-square)
 
-[![APK herunterladen](https://img.shields.io/badge/APK-herunterladen-76B545?style=for-the-badge&logo=android&logoColor=white)](https://sperling9011-dev.github.io/tunelinq/Downloads/tuneLINQ.apk)
-[![Website](https://img.shields.io/badge/Offizielle-Website-24292F?style=for-the-badge)](https://sperling9011-dev.github.io/tunelinq/)
+[![APK herunterladen](https://img.shields.io/badge/APK-herunterladen-76B545?style=for-the-badge&logo=android&logoColor=white)](https://sperling9011-dev.github.io/tuneLINQ/Downloads/tuneLINQ.apk)
+[![Website](https://img.shields.io/badge/Offizielle-Website-24292F?style=for-the-badge)](https://sperling9011-dev.github.io/tuneLINQ/)
 
-[Installation](https://sperling9011-dev.github.io/tunelinq/download.html) · [Testgruppe](https://groups.google.com/g/tunelinq-testgruppe) · [Datenschutz](https://sperling9011-dev.github.io/tunelinq/datenschutz.html)
+[Installation](https://sperling9011-dev.github.io/tuneLINQ/download.html) · [Testgruppe](https://groups.google.com/g/tuneLINQ-testgruppe) · [Datenschutz](https://sperling9011-dev.github.io/tuneLINQ/datenschutz.html)
 
 
 </div>
@@ -69,7 +69,7 @@ Mit dem kostenlosen **tuneLINQ Sync-Helper für Windows** kannst du deine Musiks
 
 PC und Smartphone müssen sich im selben lokalen Netzwerk befinden.
 
-[**Zum tuneLINQ Sync-Helper für Windows →**](https://sperling9011-dev.github.io/tunelinq-sync-helper/)
+[**Zum tuneLINQ Sync-Helper für Windows →**](https://sperling9011-dev.github.io/tuneLINQ-sync-helper/)
 
 ## 🚗 Android Auto
 
@@ -88,7 +88,7 @@ Bei einer direkten APK-Installation kann es erforderlich sein, in den Entwickler
 
 Über die offizielle Testgruppe kannst du am geschlossenen Google-Play-Test teilnehmen und die Weiterentwicklung unterstützen.
 
-1. Tritt der [tuneLINQ-Testgruppe](https://groups.google.com/g/tunelinq-testgruppe) bei.
+1. Tritt der [tuneLINQ-Testgruppe](https://groups.google.com/g/tuneLINQ-testgruppe) bei.
 2. Öffne den dort bereitgestellten Test- und Installationslink.
 3. Probiere die App aus und teile deine Erfahrungen mit.
 4. Bleibe für mindestens 14 Tage für den Test angemeldet und lasse die App installiert.
@@ -103,7 +103,7 @@ Die Freischaltung des Testlinks kann nach dem Gruppenbeitritt etwas Zeit benöti
 - Lokale Medienwiedergabe auch ohne Internetverbindung.
 - Optionale PC-Synchronisation über das eigene Netzwerk.
 
-Bei der Nutzung von Radio- und anderen Streams werden Verbindungen zu den jeweiligen Anbietern hergestellt. Weitere Informationen zur Datenverarbeitung findest du in der [Datenschutzerklärung](https://sperling9011-dev.github.io/tunelinq/datenschutz.html).
+Bei der Nutzung von Radio- und anderen Streams werden Verbindungen zu den jeweiligen Anbietern hergestellt. Weitere Informationen zur Datenverarbeitung findest du in der [Datenschutzerklärung](https://sperling9011-dev.github.io/tuneLINQ/datenschutz.html).
 
 ## 💬 Feedback & Support
 
@@ -114,12 +114,12 @@ Fehlerberichte, Verbesserungsvorschläge und Anregungen sind willkommen. Für ei
 - Beschreibung des Problems und Schritte zum Nachstellen
 - Falls möglich: Screenshots oder Bildschirmaufnahmen
 
-Feedback kannst du über die [Testgruppe](https://groups.google.com/g/tunelinq-testgruppe) oder die Kontaktmöglichkeiten auf der [offiziellen Website](https://sperling9011-dev.github.io/tunelinq/) geben.
+Feedback kannst du über die [Testgruppe](https://groups.google.com/g/tuneLINQ-testgruppe) oder die Kontaktmöglichkeiten auf der [offiziellen Website](https://sperling9011-dev.github.io/tuneLINQ/) geben.
 
 
 ---
 
-🚀🐞Welche weiteren Funktionen für die App noch geplant sind, oder welche Probleme es aktuell noch gibt, erfährst du [hier](https://github.com/sperling9011-dev/tunelinq/blob/main/FUTURE-FEATURES-AND-ISSUES.md).
+🚀🐞Welche weiteren Funktionen für die App noch geplant sind, oder welche Probleme es aktuell noch gibt, erfährst du [hier](https://github.com/sperling9011-dev/tuneLINQ/blob/main/FUTURE-FEATURES-AND-ISSUES.md).
 
 ---
 
@@ -129,6 +129,6 @@ Feedback kannst du über die [Testgruppe](https://groups.google.com/g/tunelinq-t
 
 Entwickelt von Daniel Spatkowski.
 
-[Website](https://sperling9011-dev.github.io/tunelinq/) · [APK-Download](https://sperling9011-dev.github.io/tunelinq/Downloads/tuneLINQ.apk) · [Sync-Helper](https://sperling9011-dev.github.io/tunelinq-sync-helper/) · [Datenschutz](https://sperling9011-dev.github.io/tunelinq/datenschutz.html)
+[Website](https://sperling9011-dev.github.io/tuneLINQ/) · [APK-Download](https://sperling9011-dev.github.io/tuneLINQ/Downloads/tuneLINQ.apk) · [Sync-Helper](https://sperling9011-dev.github.io/tuneLINQ-sync-helper/) · [Datenschutz](https://sperling9011-dev.github.io/tuneLINQ/datenschutz.html)
 
 </div>
