@@ -76,20 +76,12 @@ Nutze deine Musik auch im Fahrzeug. In den Einstellungen kannst du unter anderem
 
 Bei einer direkten APK-Installation kann es erforderlich sein, in den Entwicklereinstellungen von Android Auto die Option **Unbekannte Quellen** zu aktivieren. Die Anzeige hängt auch von der jeweiligen Geräte- und Fahrzeugkonfiguration ab.
 
-[Installationshinweise für Android Auto](https://sperling9011-dev.github.io/tunelinq/download.html)
-
 ## 📥 Download & Installation
 
-### Direkter APK-Download
-
-[![tuneLINQ APK](https://img.shields.io/badge/tuneLINQ-APK%20herunterladen-76B545?style=for-the-badge&logo=android&logoColor=white)](https://sperling9011-dev.github.io/tunelinq/Downloads/tuneLINQ.apk)
-
-1. Lade die APK auf dein Android-Gerät herunter.
+1. Lade den neuesten Release im Reiter "Releases" auf dein Android-Gerät herunter.
 2. Öffne die heruntergeladene Datei.
 3. Erlaube gegebenenfalls die Installation aus dieser Quelle und installiere tuneLINQ.
 4. Erteile die für deine gewählten Funktionen erforderlichen Berechtigungen.
-
-Weitere Informationen: [Download- und Installationsseite](https://sperling9011-dev.github.io/tunelinq/download.html).
 
 ### Google Play – Closed Test
 
@@ -123,9 +115,12 @@ Fehlerberichte, Verbesserungsvorschläge und Anregungen sind willkommen. Für ei
 
 Feedback kannst du über die [Testgruppe](https://groups.google.com/g/tunelinq-testgruppe) oder die Kontaktmöglichkeiten auf der [offiziellen Website](https://sperling9011-dev.github.io/tunelinq/) geben.
 
+
+---
+Welche weiteren Funktionen für die App geplant sind, oder welche Probleme es aktuell noch gibt, erfährst du hier.
 ---
 
-<div align="center">
+
 
 **tuneLINQ – Musik & Video ohne Werbung.**
 
