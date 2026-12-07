@@ -18,10 +18,11 @@
 |Status |Feature |Beschreibung 
 | :--- | :--- | :--- |
 |🔴|Neue Inhalte für "Mediathek"|Neue Gruppen: "Alben" und "Künstler:innen"
-|🔴Erweiterung von Android Auto|Die App-Ansicht für Android Auto wird umgebaut und um Funktionen erweitert: "Wiedergabelisten", "Ordner", "Titel-Favoriten", "Radio-Favoriten"
-|🔴Erweiterung von Android Auto (Teil 2)|App-Ansicht wird um die Punkte "Alben" und "Künstler:innen" erweitert|
+|🔴|Erweiterung von Android Auto|Die App-Ansicht für Android Auto wird umgebaut und um Funktionen erweitert: "Wiedergabelisten", "Ordner", "Titel-Favoriten", "Radio-Favoriten"
+|🔴|Erweiterung von Android Auto (Teil 2)|App-Ansicht wird um die Punkte "Alben" und "Künstler:innen" erweitert|
+|🟢|Komplettes Redesign|Die App-Gestaltung wird komplett restauriert und an die aktuelle moderne Designsprache angepasst|
 
-|🔴 Geplant, aber noch nicht angefangen|🟡 Bereits in Arbeit|🟢 Fertiggestellt und ab dem nächsten Update verfügbar|
+|🔴 Geplant|🟡 In Arbeit|🟢 Fertiggestellt|
 |:---|:---|:---|
 
 
