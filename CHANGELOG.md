@@ -96,3 +96,60 @@ Alle veröffentlichten Änderungen von tuneLINQ, absteigend nach Version sortier
 ### ℹ️ Hinweise
 
 - Für die Nutzung von Android Auto mussten die Entwicklereinstellungen und „Unbekannte Quellen“ in Android Auto aktiviert werden.
+
+---
+
+# Noch ältere Changelogs, bevor die App in Github veröffentlicht wurde
+
+## Version 2.1.1.0 - 02.12.2026
+
+Beidseitiges synchronisieren: 
+- tuneLINQ vergleicht die Wiedergabelisten und überträgt zuerst tatsächlich geänderte Reihenfolgen vom Handy auf den PC – dabei zählt, welche Version neuer ist. Hat die PC-Liste mehr Titel, bleibt sie maßgeblich; hat die Handy-Liste mehr Titel, werden die zusätzlichen Titel samt Dateien und Mediathek-Daten auf den PC übernommen. Anschließend werden die übrigen zur Synchronisierung markierten Wiedergabelisten wie gewohnt vom PC aufs Handy übertragen.
+
+---
+
+## Version 2.0.0.0 - 02.12.2026
+
+Neues Design: 
+- Milchglas-Optik
+- Akzentmodi
+- kleine Cover-Vorschauen für Wiedergabelisten und Ordner
+- große Vorschau in geöffneten Ansichten
+- Untere Tableiste wurde gegen eine obenliegende scrollbare Tableiste ersetzt
+
+Für Tablets optimiert:
+- vertraute Windows-Ansicht.
+
+Ausserdem:
+- Nutze die nativen tuneLINQ Visualizer im Vollbild oder importiere eigene .tlpack-Visualizer.
+- Neue Mini-Visualisierungen im Player.
+- Markiere Lieblingstitel als Favoriten
+- nutze den tuneLINQ-Equalizer auch ohne Systemeigenen Handy-Equalizer.
+- Die Synchronisierung nach Windows-Mediatheklogik verhindert Duplikate zwischen Wiedergabelisten.
+
+---
+
+## Version 1.3.2.1 - 02.11.2026
+
+- Fehler behoben, der dafür sorgte, dass Titel nicht mehr synchronisiert werden konnten
+
+---
+
+## Version 1.3.2.0 - 15.10.2026
+
+App verwendet jetzt Ducking und Auto-Stop:
+ - Die Wiedergabe wird jetzt leiser gestellt, wenn bspw. die Nagivationsstimme redet oder eine Sprachnachricht in einem Messenger wiedergegeben wird.
+ - Wiedergabe wird jetzt unterbrochen, sobald eine andere Medienapp eine Wiedergabe startet.
+
+---
+
+## Version 1.3.1.2 - 03.01.2026
+
+BugFix-Update:
+ - Fehler behoben: Der Hinweis mit der fehlenden Berechtigung wurde über der Berechtigungsabfrage gezeigt und hat so den Button "Erlauben" überdeckt.
+
+---
+
+## Version 1.3.1.1 - 02.01.2026
+
+Start des geschlossenen Tests auf Google Play.
