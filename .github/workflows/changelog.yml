@@ -1,0 +1,73 @@
+
+name: Changelog aktualisieren
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  update-changelog:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository laden
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Changelog aktualisieren
+        run: |
+          python3 <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
+              release = json.load(f)["release"]
+
+          version = release["tag_name"]
+          date = release["published_at"][:10]
+          date = ".".join(reversed(date.split("-")))
+          body = (release.get("body") or "").strip()
+          url = release["html_url"]
+
+          path = Path("CHANGELOG.md")
+          header = "# 📋 Änderungsverlauf"
+          marker = f"<!-- release:{release['id']} -->"
+
+          old = path.read_text(encoding="utf-8") if path.exists() else ""
+
+          if marker in old:
+              print("Release bereits vorhanden.")
+              raise SystemExit(0)
+
+          if old.startswith("# "):
+              header, _, old = old.partition("\n")
+
+          entry = (
+              f"{marker}\n"
+              f"## [{version}]({url}) – {date}\n\n"
+              f"{body}\n\n---\n\n"
+          )
+
+          path.write_text(
+              header + "\n\n" + entry + old.lstrip(),
+              encoding="utf-8"
+          )
+          PY
+
+      - name: Änderungen speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add CHANGELOG.md
+
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
+          git commit -m "Changelog automatisch aktualisiert"
+          git push origin main
