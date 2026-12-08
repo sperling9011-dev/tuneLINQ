@@ -119,10 +119,6 @@ Feedback kannst du über die [Testgruppe](https://groups.google.com/g/tuneLINQ-t
 
 ---
 
-🚀🐞Welche weiteren Funktionen für die App noch geplant sind, oder welche Probleme es aktuell noch gibt, erfährst du [hier](https://github.com/sperling9011-dev/tuneLINQ/blob/main/FUTURE-FEATURES-AND-ISSUES.md).
-
----
-
 
 
 **tuneLINQ – Musik & Video ohne Werbung.**
