@@ -12,10 +12,10 @@ Ein moderner Musik- und Videoplayer für Android – kostenlos, vielseitig und o
 ![Werbefrei](https://img.shields.io/badge/Werbung-Keine-76B545?style=flat-square)
 ![Android Auto](https://img.shields.io/badge/Android-Auto-4285F4?style=flat-square)
 
-[![APK herunterladen](https://img.shields.io/badge/APK-herunterladen-76B545?style=for-the-badge&logo=android&logoColor=white)](https://sperling9011-dev.github.io/tuneLINQ/Downloads/tuneLINQ.apk)
+[![APK herunterladen](https://img.shields.io/badge/APK-herunterladen-76B545?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sperling9011-dev/tuneLINQ/releases/latest)
 [![Website](https://img.shields.io/badge/Offizielle-Website-24292F?style=for-the-badge)](https://sperling9011-dev.github.io/tuneLINQ/)
 
-[Installation](https://sperling9011-dev.github.io/tuneLINQ/download.html) · [Testgruppe](https://groups.google.com/g/tuneLINQ-testgruppe) · [Datenschutz](https://sperling9011-dev.github.io/tuneLINQ/datenschutz.html)
+[Testgruppe](https://groups.google.com/g/tuneLINQ-testgruppe) · [Datenschutz](https://sperling9011-dev.github.io/tuneLINQ/datenschutz.html)
 
 
 </div>
@@ -69,7 +69,7 @@ Mit dem kostenlosen **tuneLINQ Sync-Helper für Windows** kannst du deine Musiks
 
 PC und Smartphone müssen sich im selben lokalen Netzwerk befinden.
 
-[**Zum tuneLINQ Sync-Helper für Windows →**](https://sperling9011-dev.github.io/tuneLINQ-sync-helper/)
+[**Zu tuneLINQ für Windows →**](https://sperling9011-dev.github.io/tuneLINQ-for-Windows/)
 
 ## 🚗 Android Auto
 
@@ -129,6 +129,6 @@ Feedback kannst du über die [Testgruppe](https://groups.google.com/g/tuneLINQ-t
 
 Entwickelt von Daniel Spatkowski.
 
-[Website](https://sperling9011-dev.github.io/tuneLINQ/) · [Sync-Helper](https://sperling9011-dev.github.io/tuneLINQ-sync-helper/) · [Datenschutz](https://sperling9011-dev.github.io/tuneLINQ/datenschutz.html)
+[Website](https://sperling9011-dev.github.io/tuneLINQ/) · [tuneLINQ für Windows](https://sperling9011-dev.github.io/tuneLINQ-for-Windows/) · [Datenschutz](https://sperling9011-dev.github.io/tuneLINQ/datenschutz.html)
 
 </div>
