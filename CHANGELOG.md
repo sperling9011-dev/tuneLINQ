@@ -91,6 +91,7 @@ Alle veröffentlichten Änderungen von tuneLINQ, absteigend nach Version sortier
 
 ### ✨ Neuerungen
 
+- Neues Design: zum Teil Glassmorphism, zum Teil ausfadende Enden. Schwebende Frosted Glass-Elemente und modern gehaltenes UI.
 - Die App sucht automatisch auf GitHub nach Updates und bietet die neueste Version zum Download und zur Installation an.
 
 ### ℹ️ Hinweise
