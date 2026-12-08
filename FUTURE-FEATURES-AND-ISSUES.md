@@ -2,14 +2,23 @@
 
 ## 🐞🛠️ Derzeit bekannte Probleme, welche noch behoben werden:
 
-|Priorität |Fehlerbeschreibung |Ausweichmöglichkeit |Wann wird der Fehler behoben
+|Kategorie |Fehlerbeschreibung |Ausweichmöglichkeit |Wann wird der Fehler behoben
 | :--- | :--- | :--- | :--- |
-|🟥|tuneLINQ stürzt in Android Auto ab, startet den Inhalt nicht wie eingestellt ab oder lässt sich während der Fahrt nicht bedienen|Wiedergabe vor dem Start vom Handy aus starten |Unmittelbar im nächsten Update.
-|🟨|In seltenen Fällen kommt es vor, dass das Cover im Miniplayer manchmal eine quadratische Maske statt einer kreisrunden Maske erhielt.|-|in den nächsten Updates
-|🟨|In der Tablet-Ansicht hat die Miniplayer-Leiste keine runden Enden, sondern angerundete Ecken.|-|in den nächsten Updates
+|🟥|tuneLINQ stürzt bei Bedienung in Android Auto ab, startet den Inhalt nicht wie eingestellt oder lässt sich während der Fahrt nicht bedienen|Wiedergabe vor dem Start vom Handy aus starten |Unmittelbar im nächsten Update.
+|🟩|Nach einem Kaltstart der App kommt es vor, dass das Cover im Miniplayer eine quadratische Maske statt einer kreisrunden Maske erhält.|-|in den nächsten Updates
+|🟩|In der Tablet-Ansicht hat die Miniplayer-Leiste keine runden Enden, sondern angerundete Ecken.|-|in den nächsten Updates
 
-|🟥 Erheblicher Fehler|🟧 Moderater Fehler|🟨 Weniger wichtiger Fehler|
-|:---|:---|:---|
+<details>
+<summary><b>Bedeutung der einzelnen Kategorien</b></summary>
+
+| Kategorie | Bezeichnung | Bedeutung |
+| :--- | :--- | :--- |
+| 🟪 | Kritisch | Es kann zu Funktionsausfällen, Abstürzen oder gravierenden Fehlern bis hin zur Unbedienbarkeit kommen. |
+| 🟥 | Schwerwiegend | Fehler, die den Funktionsumfang oder die Bedienbarkeit einzelner oder mehrerer Funktionen deutlich einschränken. |
+| 🟨 | Moderat | Darstellungs- oder Performance-Probleme, welche die Funktionen nicht einschränken, aber die Benutzererfahrung negativ beeinflussen. |
+| 🟩 | Geringfügig | Darstellungsfehler oder optische Mängel, welche die Funktion nicht einschränken. |
+
+</details>
 
 ---
 
@@ -22,8 +31,16 @@
 |🔴|Erweiterung von Android Auto (Teil 2)|App-Ansicht wird um die Punkte "Alben" und "Künstler:innen" erweitert|
 |🟢|Komplettes Redesign|Die App-Gestaltung wird komplett restauriert und an die aktuelle moderne Designsprache angepasst|
 
-|🔴 Geplant|🟡 In Arbeit|🟢 Fertiggestellt|
-|:---|:---|:---|
+<details>
+<summary><b>Bedeutung der einzelnen Status</b></summary>
+
+| Status | Bezeichnung | Beschreibung |
+| :--- | :--- | :--- |
+| 🔴 | Geplant | Feature wird intern für die Umsetzung geplant und strukturiert. |
+| 🟡 | In Arbeit | Feature wird bereits programmiert und getestet. |
+| 🟢 | Fertiggestellt | Feature wurde fertiggestellt und ist in diesem oder im nächsten Update integriert (siehe Changelog für weitere Informationen). |
+
+</details>
 
 
 ---
