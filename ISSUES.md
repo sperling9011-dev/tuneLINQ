@@ -1,16 +1,18 @@
 
 
-## 🐞🛠️ Derzeit bekannte Probleme, welche noch behoben werden:
+## 🐞🛠️ Derzeit bekannte Bugs, die noch behoben werden sollen:
 
-|Kategorie |Fehlerbeschreibung |Ausweichmöglichkeit |Wann wird der Fehler behoben
-| :---: | :--- | :--- | :--- |
-|🟥|tuneLINQ stürzt bei Bedienung in Android Auto ab, startet den Inhalt nicht wie eingestellt oder lässt sich während der Fahrt nicht bedienen|Wiedergabe vor dem Start vom Handy aus starten |Unmittelbar im nächsten Update.
-|🟩|Nach einem Kaltstart der App kommt es vor, dass das Cover im Miniplayer eine quadratische Maske statt einer kreisrunden Maske erhält.|-|in den nächsten Updates
-|🟩|In der Tablet-Ansicht hat die Miniplayer-Leiste keine runden Enden, sondern angerundete Ecken.|-|in den nächsten Updates
-||~~Der Wechsel von Mini- zu Vollbildplayer läuft sehr unperformant und mit wenigen FPS~~|~~-~~|wurde behoben 
-||~~Milchglas-Effekte laufen sehr unperformant und mit wenigen FPS~~|~~Milchglas-Effekt in den Einstellungen deaktivieren~~|wurde behoben
-||~~Popup-Queue Animation und Bedienung ist sehr unperformant und mit starken Rucklern~~|~~-~~|wurde behoben
-||~~Die App stürzt nach einem Wechsel von Hochkant <> Breitbild unkontrolliert ab~~|~~-~~|wurde behoben
+| Schweregrad  | Beschreibung | Bereich | Workaround | Behebungszeitpunkt |
+| :---: | :--- | :--- | :--- | :--- |
+| 🟥 | tuneLINQ lässt sich in Android Auto während der Fahrt nicht bedienen | bei serienmäßig eingebautem Android-Auto oder wenn diese über echte Sensordaten vom Auto verfügt | Wiedergabe vor dem Start vom Handy aus starten | Unmittelbar im nächsten Update.
+| 🟥 | tuneLINQ startet in Android Auto nicht die eingestellte Wiedergabe, wenn noch keine Audioquelle vorhanden ist | bei zusätzlich nachgerüsteten Android Auto für bspw. Motorräder und Roller, wo die Audiowiedergabe parallel zu Android Auto zwischen Handy und Bluetooth-Empfänger ausgegeben wird | Wiedergabequelle sofern möglich vor Android Auto starten | Unmittelbar im nächsten Update.
+| 🟪 | tuneLINQ lässt sich in Android Auto nicht starten und wird direkt mit "... unbekannter Fehler ..." quittiert. In manchen Fällen lässt sich die App öffnen, zeigt aber statt Tabs nur jeweils Menüpunkte mit App-Icon an und stürzt nach Tippen darauf direkt ab | bisher nur in Android Studio mit emuliertem Android Auto aufgetreten | Wiedergabe vor dem Start vom Handy aus starten | Unmittelbar im nächsten Update.
+| 🟩 | Cover im Miniplayer hat eine quadratische Maske statt einer kreisrunden Maske | Nach einem frischen App-Start | - | in späteren Updates
+| 🟩 | Miniplayer-Leiste hat keine runden Enden, sondern angerundete Ecken. | ausschließlich auf Tablets | - | in späteren Updates
+| | ~~Player-Morph läuft sehr unperformant und mit wenigen FPS~~ | ~~beim Wechsel von Miniplayer <> Vollbildplayer~~ | ~~-~~ | wurde behoben 
+| | ~~Milchglas-Effekte laufen sehr unperformant und mit wenigen FPS~~ | ~~überall, wo der Milchglas-Effekt dargestellt wird~~ | ~~Milchglas-Effekt in den Einstellungen deaktivieren~~ | wurde behoben
+| | ~~Popup-Queue Animation und Bedienung ist sehr unperformant und mit starken Rucklern~~ | ~~trat besonders auf der Startseite und in geöffneten Wiedergabelisten oder Ordnern auf~~ | ~~-~~ | wurde behoben
+| | ~~Die App stürzt nach einem Wechsel von Hochkant <> Breitbild unkontrolliert ab~~ | ~~Vollbildplayer~~ | ~~möglichst nicht das Handy drehen, wenn der Vollbildplayer aktiv ist~~ | wurde behoben
 
 <details>
 <summary><b>Bedeutung der einzelnen Kategorien</b></summary>
