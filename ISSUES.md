@@ -4,7 +4,7 @@
 
 | Schweregrad  | Beschreibung | Bereich | Workaround | Behebungszeitpunkt |
 | :---: | :--- | :--- | :--- | :--- |
-|  | tuneLINQ lässt sich in Android Auto während der Fahrt nicht bedienen | bei serienmäßig eingebautem Android-Auto oder wenn diese über echte Sensordaten vom Auto verfügt | Wiedergabe vor dem Start vom Handy aus starten | wurde in Version 27.0.2 korrigiert, konnte aber nicht getestet werden. Warte noch auf Rückmeldung
+| 🟪 | *tuneLINQ lässt sich in Android Auto während der Fahrt nicht bedienen* | *bei serienmäßig eingebautem Android-Auto oder wenn diese über echte Sensordaten vom Auto verfügt* | *-* | wurde korrigiert in Version 27.0.2, Praxistest steht noch aus.
 | 🟩 | Cover im Miniplayer hat eine quadratische Maske statt einer kreisrunden Maske | Nach einem frischen App-Start | - | in späteren Updates
 | 🟩 | Miniplayer-Leiste hat keine runden Enden, sondern angerundete Ecken. | ausschließlich auf Tablets | - | in späteren Updates
 |  | ~~tuneLINQ startet in Android Auto nicht die eingestellte Wiedergabe, wenn noch keine Audioquelle vorhanden ist~~ | ~~bei zusätzlich nachgerüsteten Android Auto für bspw. Motorräder und Roller, wo die Audiowiedergabe parallel zu Android Auto zwischen Handy und Bluetooth-Empfänger ausgegeben wird~~ | ~~Wiedergabequelle sofern möglich vor Android Auto starten~~ | wurde behoben in Version 27.0.2.
