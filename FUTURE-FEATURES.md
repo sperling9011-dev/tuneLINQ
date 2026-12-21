@@ -4,9 +4,9 @@
 
 | Status | Feature | Beschreibung | Geplante App-Version
 | :---: | :--- | :--- | :--- |
-| 🔴 | Neue Inhalte für "Mediathek" | Neue Gruppen: "Alben" und "Künstler:innen" | 27.2
-| 🔴 | Erweiterung von Android Auto (Teil 2) | App-Ansicht wird um die Punkte "Alben" und "Künstler:innen" erweitert | 27.2
-| 🔴 | Erweiterung von Android Auto | Die App-Ansicht für Android Auto wird umgebaut und um Funktionen erweitert: "Wiedergabelisten", "Ordner", "Titel-Favoriten", "Radio-Favoriten" | 27.1
+| 🟢 | Neue Inhalte für "Mediathek" | Neue Gruppen: "Alben" und "Künstler:innen" | 27.3
+| 🟢 | Erweiterung von Android Auto (Teil 2) | App-Ansicht wird um die Punkte "Alben" und "Künstler:innen" erweitert | 27.3
+| 🟢 | Erweiterung von Android Auto | Die App-Ansicht für Android Auto wird umgebaut und um Funktionen erweitert: "Wiedergabelisten", "Ordner", "Titel-Favoriten", "Radio-Favoriten" | 27.3
 
 <details>
 <summary><b>Bedeutung der einzelnen Status</b></summary>
