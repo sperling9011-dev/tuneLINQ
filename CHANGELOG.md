@@ -1,5 +1,23 @@
 # 📋 Änderungsverlauf
 
+<!-- release:491522613 -->
+## [VersionCode=270300](https://github.com/sperling9011-dev/tuneLINQ/releases/tag/VersionCode%3D270300) – 21.12.2026
+
+### WAS IST NEU?
+**Neue Funktionen:**
+- Künstler:innen und Alben lassen sich nun synchronisieren. Sämtliche Vorschaukarten und Android Auto Instanz wurden entsprechend aktualisiert.
+
+
+---
+[Gesamter Changelog](https://guthub.com/sperling9011-dev/tuneLINQ/blob/main/CHANGELOG.md)
+
+---
+Schaue dir vorher **🐞[Bekannte Fehler in dieser Version](https://github.com/sperling9011-dev/tunelinq/blob/main/ISSUES.md)**  an, bevor du dieses Update installierst.
+
+**🚀[Geplante Features für zukünftige Versionen](https://github.com/sperling9011-dev/tunelinq/blob/main/FUTURE-FEATURES.md)** ansehen.
+
+---
+
 <!-- release:481575463 -->
 ## [VersionCode=270010](https://github.com/sperling9011-dev/tuneLINQ/releases/tag/VersionCode%3D270010) – 14.12.2026
 
