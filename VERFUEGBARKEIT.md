@@ -5,6 +5,9 @@
 | Android | GitHub | 🟢[![Aktuelle tuneLINQ-Version auf GitHub](https://img.shields.io/github/v/release/sperling9011-dev/tuneLINQ?display_name=release&label=)](https://github.com/sperling9011-dev/tuneLINQ/releases/latest) | Öffentlich verfügbar | [Zum neuesten Release mit APK](https://github.com/sperling9011-dev/tuneLINQ/releases/latest) |
 | Android | Google Play Store | 🟡27.3 | Geschlossener Test | [Bei Google Play öffnen](https://play.google.com/store/apps/details?id=com.danielspatkowski.tunelinq) |
 | Windows (x64) | Microsoft Store | 🟢27.3.3 | In DE/A/CH verfügbar | [Im Microsoft Store öffnen](https://apps.microsoft.com/detail/9PP6ZKNPPL56?hl=de-de&gl=DE&ocid=pdpshare) |
+| Windows (Arm64) | - | - | geplant | - |
+| ~~iOS / iPadOS~~ | ~~-~~ | ~~-~~ | ~~nicht geplant~~ | ~~-~~ |
+| ~~macOS~~ | ~~-~~ | ~~-~~ | ~~nicht geplant~~ | ~~-~~ |
 
 Für den **geschlossenen Test** musst du bei Google Play mit einem freigeschalteten Google-Konto angemeldet sein.
 
