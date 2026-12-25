@@ -1,5 +1,30 @@
 # 📋 Änderungsverlauf
 
+<!-- release:497342114 -->
+## [VersionCode=270302](https://github.com/sperling9011-dev/tuneLINQ/releases/tag/VersionCode%3D270302) – 25.12.2026
+
+### WAS IST NEU?
+**Neue Funktionen**
+
+- Künstler:innenfotos von nicht aktiv synchronisierten Medien sucht die App jetzt selbst zusammen
+- Alben werden aus nicht aktiv synchronisierten Medien nun selbst zusammengestellt.
+
+**Korrektur / Angleichung:**
+
+- Sortierreihenfolge von Alben und Künstler:innen vereinheitlicht: (A-Z, 0,9, -:;)
+
+
+
+---
+[Gesamter Changelog](https://guthub.com/sperling9011-dev/tuneLINQ/blob/main/CHANGELOG.md)
+
+---
+Schaue dir vorher **🐞[Bekannte Fehler in dieser Version](https://github.com/sperling9011-dev/tunelinq/blob/main/ISSUES.md)**  an, bevor du dieses Update installierst.
+
+**🚀[Geplante Features für zukünftige Versionen](https://github.com/sperling9011-dev/tunelinq/blob/main/FUTURE-FEATURES.md)** ansehen.
+
+---
+
 <!-- release:491522613 -->
 ## [VersionCode=270300](https://github.com/sperling9011-dev/tuneLINQ/releases/tag/VersionCode%3D270300) – 21.12.2026
 
