@@ -11,6 +11,7 @@
 
 Für den **geschlossenen Test** musst du bei Google Play mit einem freigeschalteten Google-Konto angemeldet sein.
 
-🟡= Nicht mehr aktuelle Version, auf Update warten
-🟢= Aktuelle Version
+🟡= Nicht mehr aktuelle Version, auf Update warten.
+
+🟢= Aktuelle Version (mit dieser Farbe markierten Versionen sind garantiert miteinander kompatibel).
 <!-- Die GitHub-Version wird automatisch über den Release-Namen aktualisiert. Store-Versionen und Teststatus bei Änderungen manuell anpassen. -->
