@@ -1,5 +1,29 @@
 # 📋 Änderungsverlauf
 
+<!-- release:498399222 -->
+## [VersionCode=270304](https://github.com/sperling9011-dev/tuneLINQ/releases/tag/VersionCode%3D270304) – 26.12.2026
+
+### WAS IST NEU?
+**Neue Funktionen**
+
+- Lege dieselben vorgefertigten Covermuster für Wiedergabelisten und Ordner fest wie in der Windows-App.
+
+**Korrektur / Angleichung:**
+
+- Covermuster werden einheitlich eingefärbt wie in der Windows-App
+
+
+
+---
+[Gesamter Changelog](https://guthub.com/sperling9011-dev/tuneLINQ/blob/main/CHANGELOG.md)
+
+---
+Schaue dir vorher **🐞[Bekannte Fehler in dieser Version](https://github.com/sperling9011-dev/tunelinq/blob/main/ISSUES.md)**  an, bevor du dieses Update installierst.
+
+**🚀[Geplante Features für zukünftige Versionen](https://github.com/sperling9011-dev/tunelinq/blob/main/FUTURE-FEATURES.md)** ansehen.
+
+---
+
 <!-- release:497342114 -->
 ## [VersionCode=270302](https://github.com/sperling9011-dev/tuneLINQ/releases/tag/VersionCode%3D270302) – 25.12.2026
 
