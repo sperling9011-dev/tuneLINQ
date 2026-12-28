@@ -1,5 +1,33 @@
 # 📋 Änderungsverlauf
 
+<!-- release:501185848 -->
+## [VersionCode=270305](https://github.com/sperling9011-dev/tuneLINQ/releases/tag/VersionCode%3D270305) – 28.12.2026
+
+### WAS IST NEU?
+**Neue Funktionen**
+
+
+**Korrektur:**
+
+- Fehler behoben, wodurch Cover im Miniplayer manchmal eine quadratische Maske statt einer kreisrunden Maske hatte
+- Fehler behoben, wodurch die Miniplayer-Leiste in der Tablet-Ansicht keine runden Enden hatte, sondern angerundete Ecken
+
+
+
+---
+[Gesamter Changelog](https://guthub.com/sperling9011-dev/tuneLINQ/blob/main/CHANGELOG.md)
+
+---
+**[🐞Fehler melden oder 🚀Funktionsidee einreichen](https://github.com/sperling9011-dev/tuneLINQ/issues/new/choose)** (kostenloses Github-Konto erforderlich).
+
+<!--
+Schaue dir vorher **🐞[Bekannte Fehler in dieser Version](https://github.com/sperling9011-dev/tunelinq/blob/main/ISSUES.md)**  an, bevor du dieses Update installierst.
+
+**🚀[Geplante Features für zukünftige Versionen](https://github.com/sperling9011-dev/tunelinq/blob/main/FUTURE-FEATURES.md)** ansehen.
+-->
+
+---
+
 <!-- release:498399222 -->
 ## [VersionCode=270304](https://github.com/sperling9011-dev/tuneLINQ/releases/tag/VersionCode%3D270304) – 26.12.2026
 
