@@ -1,0 +1,28 @@
+name: Funktion für die Android-App vorschlagen
+description: Schlage eine neue Funktion oder eine Verbesserung für tuneLINQ auf Android vor.
+title: "[Android · Idee] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deine Idee! Schau bitte zuerst nach, ob es schon einen ähnlichen Vorschlag gibt.
+        Falls ja, kannst du dort dein Beispiel ergänzen oder mit 👍 abstimmen.
+  - type: textarea
+    id: idee
+    attributes:
+      label: Was wünschst du dir?
+      description: Beschreibe, was du in tuneLINQ gerne tun möchtest.
+    validations:
+      required: true
+  - type: textarea
+    id: beispiel
+    attributes:
+      label: Wann würde dir das helfen?
+      description: Erzähl uns an einem Beispiel, was dir heute fehlt oder zu umständlich ist.
+    validations:
+      required: true
+  - type: textarea
+    id: umsetzung
+    attributes:
+      label: Wie könnte das in der App aussehen?
+      description: Hier ist Platz für Details, Alternativen oder eine Skizze. Entferne bitte persönliche Daten aus Screenshots.

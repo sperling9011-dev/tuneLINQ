@@ -1,0 +1,56 @@
+name: Fehler in der Android-App melden
+description: Beschreibe, was in tuneLINQ für Android nicht wie erwartet funktioniert.
+title: "[Android · Fehler] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du uns hilfst, tuneLINQ zu verbessern!
+        Schau bitte zuerst nach, ob der Fehler bereits gemeldet wurde.
+        Entferne persönliche Daten und Zugangsdaten aus Texten, Screenshots und Protokollen.
+  - type: textarea
+    id: fehler
+    attributes:
+      label: Was ist passiert?
+      description: Falls eine Fehlermeldung erscheint, gib bitte ihren Wortlaut an.
+      placeholder: Beim Wechsel zum nächsten Titel stoppt die Wiedergabe.
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Wie lässt sich der Fehler auslösen?
+      description: Wenn du ihn nicht erneut auslösen kannst, beschreibe kurz, was du davor gemacht hast.
+      placeholder: |
+        1. Eine Wiedergabeliste öffnen.
+        2. Den ersten Titel abspielen.
+        3. Auf „Weiter“ tippen.
+    validations:
+      required: true
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Was hättest du erwartet?
+      placeholder: Der nächste Titel sollte automatisch starten.
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: tuneLINQ-Version
+      placeholder: z. B. 27.3.4
+  - type: input
+    id: android-version
+    attributes:
+      label: Android-Version
+      placeholder: z. B. Android 16
+  - type: input
+    id: geraet
+    attributes:
+      label: Hersteller und Gerätemodell
+      placeholder: z. B. Google Pixel 9
+  - type: textarea
+    id: details
+    attributes:
+      label: Weitere Hinweise oder Screenshots
+      description: Tritt der Fehler nur manchmal oder nur unter bestimmten Bedingungen auf, etwa mit Bluetooth-Kopfhörern?
