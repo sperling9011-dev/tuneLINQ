@@ -1,5 +1,33 @@
 # 📋 Änderungsverlauf
 
+<!-- release:504269162 -->
+## [VersionCode=270400](https://github.com/sperling9011-dev/tuneLINQ/releases/tag/VersionCode%3D270400) – 30.12.2026
+
+### WAS IST NEU?
+**Neue Funktionen**
+
+
+**Neue Funktionen:**
+
+- Eigene EQ-Presets lassen sich nun speichern und werden automatisch synchronisiert
+- Wiedergabelisten lassen sich nun duplizieren
+
+
+
+---
+[Gesamter Changelog](https://guthub.com/sperling9011-dev/tuneLINQ/blob/main/CHANGELOG.md)
+
+---
+**[🐞Fehler melden oder 🚀Funktionsidee einreichen](https://github.com/sperling9011-dev/tuneLINQ/issues/new/choose)** (kostenloses Github-Konto erforderlich).
+
+<!--
+Schaue dir vorher **🐞[Bekannte Fehler in dieser Version](https://github.com/sperling9011-dev/tunelinq/blob/main/ISSUES.md)**  an, bevor du dieses Update installierst.
+
+**🚀[Geplante Features für zukünftige Versionen](https://github.com/sperling9011-dev/tunelinq/blob/main/FUTURE-FEATURES.md)** ansehen.
+-->
+
+---
+
 <!-- release:501185848 -->
 ## [VersionCode=270305](https://github.com/sperling9011-dev/tuneLINQ/releases/tag/VersionCode%3D270305) – 28.12.2026
 
