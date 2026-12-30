@@ -11,7 +11,7 @@
 
 Für den **geschlossenen Test** musst du bei Google Play mit einem freigeschalteten Google-Konto angemeldet sein.
 
-*=Neue Version wurde bei Google Play eingereicht und wird in den nächsten Tagen ebenfalls auf Version 27.3.5 angehoben.
+*=Neue Version wurde bei Google Play eingereicht und wird in den nächsten Tagen ebenfalls auf Version 27.4 angehoben.
 
 🟢= Aktuelle Version und kompatibel mit Grün oder Orange markierten Versionen.
 
